@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-forest: #0b3d2e;
-  --color-forest-2: #145c3f;
-  --color-forest-deep: #082a20;
-  --color-moss: #4c7a5e;
+  --color-forest: #1d5a49;
+  --color-forest-2: #2d725d;
+  --color-forest-deep: #123d31;
+  --color-moss: #5f8d72;
   --color-gold: #f0b429;
   --color-gold-dim: #c9920f;
   --color-gold-light: #fbd980;

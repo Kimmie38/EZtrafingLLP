@@ -11,8 +11,18 @@ const TAGLINES = [
   "Petroleum, LNG & LPG — Sourced with Precision",
 ];
 
+const OIL_IMAGES = [
+  "/images/oilimage1.png",
+  "/images/oilimage2.png",
+  "/images/oilimage3.png",
+  "/images/oilimage4.png",
+];
+
+const easeCurve = [0.16, 1, 0.3, 1] as [number, number, number, number];
+
 export default function Hero() {
   const [index, setIndex] = useState(0);
+  const [imageIndex, setImageIndex] = useState(0);
 
   useEffect(() => {
     const id = setInterval(() => {
@@ -21,23 +31,36 @@ export default function Hero() {
     return () => clearInterval(id);
   }, []);
 
+  useEffect(() => {
+    const id = setInterval(() => {
+      setImageIndex((i) => (i + 1) % OIL_IMAGES.length);
+    }, 5000);
+    return () => clearInterval(id);
+  }, []);
+
   return (
-    <section className="relative min-h-screen flex flex-col justify-end overflow-hidden bg-forest-deep grain-overlay">
-      <motion.div
-        initial={{ scale: 1.12, opacity: 0 }}
-        animate={{ scale: 1, opacity: 1 }}
-        transition={{ duration: 1.6, ease: [0.16, 1, 0.3, 1] }}
-        className="absolute inset-0"
-      >
-        <img
-          src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?q=80&w=2400&auto=format&fit=crop"
-          alt="Petroleum storage terminal at dusk"
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-forest-deep via-forest-deep/75 to-forest-deep/30" />
-        <div className="absolute inset-0 bg-gradient-to-r from-forest-deep/80 via-transparent to-forest-deep/50" />
-        <div className="absolute inset-0 bg-forest/20 mix-blend-multiply" />
-      </motion.div>
+    <section className="relative min-h-screen flex flex-col justify-end overflow-hidden bg-[#0a1918]">
+      <div className="absolute inset-0 overflow-hidden">
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={OIL_IMAGES[imageIndex]}
+            initial={{ opacity: 0, scale: 1.08 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 1.08 }}
+            transition={{ duration: 1.4, ease: easeCurve }}
+            className="absolute inset-0"
+          >
+            <img
+              src={OIL_IMAGES[imageIndex]}
+              alt="Oil and energy infrastructure background"
+              className="w-full h-full object-cover scale-105 contrast-125 brightness-110"
+            />
+          </motion.div>
+        </AnimatePresence>
+        <div className="absolute inset-0 bg-gradient-to-t from-[#051716]/80 via-[#0b1f1d]/55 to-[#0b1f1d]/20" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#071b1a]/70 via-transparent to-[#071b1a]/35" />
+        <div className="absolute inset-0 bg-forest/5 mix-blend-multiply" />
+      </div>
 
       <div className="relative z-10 mx-auto max-w-7xl w-full px-6 pb-28 pt-40">
         <motion.p
@@ -56,7 +79,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -24 }}
-              transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+              transition={{ duration: 0.7, ease: easeCurve }}
               className="font-display font-semibold text-4xl sm:text-6xl md:text-7xl leading-[1.05] tracking-tight text-cream max-w-4xl"
             >
               {TAGLINES[index]}

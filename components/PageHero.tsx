@@ -14,16 +14,17 @@ export default function PageHero({
   image: string;
 }) {
   return (
-    <section className="relative h-[62vh] min-h-[420px] flex items-end overflow-hidden bg-forest-deep grain-overlay">
+    <section className="relative h-[62vh] min-h-[420px] flex items-end overflow-hidden bg-black/80">
       <motion.img
         initial={{ scale: 1.1, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
-        transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1] }}
+        transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
         src={image}
         alt={title}
         className="absolute inset-0 w-full h-full object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-forest-deep via-forest-deep/70 to-forest-deep/20" />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-black/20" />
+      <div className="absolute inset-0 bg-gradient-to-r from-black/65 via-transparent to-black/30" />
 
       <div className="relative z-10 mx-auto max-w-7xl w-full px-6 pb-16 pt-32">
         <motion.p

@@ -38,11 +38,20 @@ export default function Navbar() {
       }`}
     >
       <nav className="mx-auto max-w-7xl px-6 flex items-center justify-between">
-        <Link href="/" className="font-display font-bold text-lg tracking-tight text-cream">
-          EZ<span className="text-gold">TRADING</span>
+        <Link href="/" className="flex items-center gap-3 text-cream hover:opacity-90 transition-opacity">
+          <div className="bg-white/10 backdrop-blur-sm border border-white/15 rounded-full p-1.5 shadow-sm shadow-black/20">
+            <img
+              src="/images/logollp.png"
+              alt="EZ Trading LLP logo"
+              className="h-11 w-11 object-contain rounded-full"
+            />
+          </div>
+          <span className="font-display font-bold text-lg tracking-tight text-cream leading-none">
+            EZ<span className="text-gold">TRADING</span>
+          </span>
         </Link>
 
-        <ul className="hidden md:flex items-center gap-8 font-mono text-xs uppercase tracking-widest">
+        <ul className="hidden md:flex items-center gap-8 font-mono text-sm uppercase tracking-[0.18em]">
           {LINKS.map((l) => {
             const active = pathname === l.href;
             return (
@@ -62,7 +71,7 @@ export default function Navbar() {
 
         <Link
           href="/contact"
-          className="hidden md:inline-flex items-center bg-gold text-forest-deep text-xs font-mono font-semibold uppercase tracking-widest px-4 py-2 hover:bg-gold-light transition-colors"
+          className="hidden md:inline-flex items-center bg-gold text-forest-deep text-xs font-mono font-semibold uppercase tracking-[0.18em] px-5 py-2.5 hover:bg-gold-light transition-colors"
         >
           Request a Quote
         </Link>
