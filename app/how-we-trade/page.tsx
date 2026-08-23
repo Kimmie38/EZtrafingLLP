@@ -15,7 +15,7 @@ export default function HowWeTradePage() {
         eyebrow="How We Trade"
         title="Flexible international structures, from inquiry to delivery."
         desc="Transactions built around FOB and CIF terms, priced against recognized market benchmarks such as Platts."
-        image="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?q=80&w=2400&auto=format&fit=crop"
+        image="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2400&auto=format&fit=crop"
       />
       <ProcessDetail />
       <IncotermsSplit />

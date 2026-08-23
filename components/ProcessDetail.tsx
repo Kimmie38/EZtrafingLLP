@@ -20,13 +20,13 @@ const STEPS = [
     icon: FileSignature,
     title: "03 — Contract",
     desc: "Terms are agreed on FOB or CIF structures. Pricing is generally linked to a market benchmark such as Platts, so both sides work from the same reference.",
-    img: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1200&auto=format&fit=crop",
+    img: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=1200&auto=format&fit=crop",
   },
   {
     icon: Ship,
     title: "04 — Delivery",
     desc: "The arrangement is executed and coordinated through to destination, with independent inspection available to verify volume and quality.",
-    img: "https://images.unsplash.com/photo-1494412651409-8963ce7935a7?q=80&w=1200&auto=format&fit=crop",
+    img: "https://images.unsplash.com/photo-1500595046743-cd271d694d30?q=80&w=1200&auto=format&fit=crop",
   },
 ];
 

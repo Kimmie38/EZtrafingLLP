@@ -14,7 +14,7 @@ export default function MarketsPage() {
         eyebrow="Markets We Serve"
         title="Building energy relationships across international markets."
         desc="From our base in Almaty, we connect buyers and suppliers across Central Asia, the Middle East, South & Southeast Asia and Europe."
-        image="https://images.unsplash.com/photo-1451187863213-d1bcbaae3fa3?q=80&w=2400&auto=format&fit=crop"
+        image="https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=2400&auto=format&fit=crop"
       />
       <MarketsDetail />
     </main>

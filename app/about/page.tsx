@@ -16,7 +16,7 @@ export default function AboutPage() {
         eyebrow="About EZ Trading"
         title="A trading desk built to make energy sourcing straightforward."
         desc="Based in Almaty, Kazakhstan — facilitating the connection between qualified buyers and suitable suppliers across international energy markets."
-        image="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=2400&auto=format&fit=crop"
+        image="https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=2400&auto=format&fit=crop"
       />
 
       <section className="bg-cream py-24 md:py-32">

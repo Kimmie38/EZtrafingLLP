@@ -5,10 +5,10 @@ import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 
 const REGIONS = [
-  { name: "Central Asia", desc: "Home base — Almaty, Kazakhstan.", img: "https://images.unsplash.com/photo-1508444845599-5c89863b1c4a?q=80&w=1400&auto=format&fit=crop" },
-  { name: "Middle East", desc: "Refined product and LPG sourcing.", img: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1400&auto=format&fit=crop" },
-  { name: "South & SE Asia", desc: "Growing demand for diesel and LNG.", img: "https://images.unsplash.com/photo-1494412651409-8963ce7935a7?q=80&w=1400&auto=format&fit=crop" },
-  { name: "Europe", desc: "CIF NWE benchmark-linked supply.", img: "https://images.unsplash.com/photo-1520333789090-1afc82db536a?q=80&w=1400&auto=format&fit=crop" },
+  { name: "Central Asia", desc: "Home base — Almaty, Kazakhstan.", img: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1400&auto=format&fit=crop" },
+  { name: "Middle East", desc: "Refined product and LPG sourcing.", img: "https://images.unsplash.com/photo-1494412651409-8963ce7935a7?q=80&w=1400&auto=format&fit=crop" },
+  { name: "South & SE Asia", desc: "Growing demand for diesel and LNG.", img: "https://images.unsplash.com/photo-1520333789090-1afc82db536a?q=80&w=1400&auto=format&fit=crop" },
+  { name: "Europe", desc: "CIF NWE benchmark-linked supply.", img: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1400&auto=format&fit=crop" },
 ];
 
 export default function Markets() {

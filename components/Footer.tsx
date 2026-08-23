@@ -52,13 +52,20 @@ export default function Footer() {
             </div>
             <div className="flex items-start gap-3">
               <Mail className="text-gold shrink-0 mt-0.5" size={18} />
-              <a href="mailto:info@eztradingllp.com" className="text-cream/70 hover:text-gold">
-                info@eztradingllp.com
+              <a href="mailto:sales@eztradingllp.com" className="text-cream/70 hover:text-gold">
+                sales@eztradingllp.com
               </a>
             </div>
             <div className="flex items-start gap-3">
               <Phone className="text-gold shrink-0 mt-0.5" size={18} />
-              <span className="text-cream/70">+7 (___) ___-____</span>
+              <a
+                href="https://wa.me/19176198985"
+                target="_blank"
+                rel="noreferrer"
+                className="text-cream/70 hover:text-gold"
+              >
+                +1 917 619 8985
+              </a>
             </div>
           </div>
         </motion.div>

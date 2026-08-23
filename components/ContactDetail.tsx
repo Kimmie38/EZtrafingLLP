@@ -40,13 +40,20 @@ export default function ContactDetail() {
             </div>
             <div className="flex items-start gap-3">
               <Mail className="text-gold-dim shrink-0 mt-0.5" size={18} />
-              <a href="mailto:info@eztradingllp.com" className="text-mist hover:text-gold-dim">
-                info@eztradingllp.com
+              <a href="mailto:sales@eztradingllp.com" className="text-mist hover:text-gold-dim">
+                sales@eztradingllp.com
               </a>
             </div>
             <div className="flex items-start gap-3">
               <Phone className="text-gold-dim shrink-0 mt-0.5" size={18} />
-              <span className="text-mist">+7 (___) ___-____</span>
+              <a
+                href="https://wa.me/19176198985"
+                target="_blank"
+                rel="noreferrer"
+                className="text-mist hover:text-gold-dim"
+              >
+                +1 917 619 8985
+              </a>
             </div>
           </div>
         </motion.div>

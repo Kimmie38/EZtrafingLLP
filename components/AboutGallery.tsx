@@ -3,11 +3,11 @@
 import { motion } from "framer-motion";
 
 const IMAGES = [
-  "https://images.unsplash.com/photo-1610375461369-d613b564f4c4?q=80&w=1200&auto=format&fit=crop",
   "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?q=80&w=1200&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1454165833767-027ac4ecf1d3?q=80&w=1200&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1518709268805-4e9042af2176?q=80&w=1200&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1610028926110-ba97cf3a6afd?q=80&w=1200&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1545262810-77515befe149?q=80&w=1200&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=1200&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1500595046743-cd271d694d30?q=80&w=1200&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1200&auto=format&fit=crop",
 ];
 
 export default function AboutGallery() {

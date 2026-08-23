@@ -36,7 +36,7 @@ const PRODUCTS = [
     desc: "Propane and butane for domestic cylinder markets, autogas and industrial applications.",
     specs: ["Propane / Butane / Mix", "Bulk & packaged"],
     basis: "Platts CP",
-    img: "https://images.unsplash.com/photo-1615800098883-6b5f6b6b6b0e?q=80&w=1200&auto=format&fit=crop",
+    img: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=1200&auto=format&fit=crop",
   },
   {
     name: "Bitumen",
@@ -57,14 +57,14 @@ const PRODUCTS = [
     desc: "Granular and lump sulfur for fertilizer production and industrial chemical processes.",
     specs: ["Granular / Lump", "Bulk vessel loading"],
     basis: "FOB",
-    img: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?q=80&w=1200&auto=format&fit=crop",
+    img: "https://images.unsplash.com/photo-1500595046743-cd271d694d30?q=80&w=1200&auto=format&fit=crop",
   },
   {
     name: "Urea",
     desc: "Prilled 46% nitrogen urea for agricultural fertilizer blenders and industrial buyers.",
     specs: ["Prilled 46% N", "Bagged or bulk"],
     basis: "FOB",
-    img: "https://images.unsplash.com/photo-1500595046743-cd271d694d30?q=80&w=1200&auto=format&fit=crop",
+    img: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1200&auto=format&fit=crop",
   },
 ];
 

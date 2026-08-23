@@ -7,25 +7,25 @@ const REGIONS = [
     name: "Central Asia",
     desc: "Our home market. Almaty gives us direct reach into regional pipeline and rail infrastructure connecting to wider Eurasian trade routes.",
     products: "Diesel, LPG, Bitumen",
-    img: "https://images.unsplash.com/photo-1508444845599-5c89863b1c4a?q=80&w=1600&auto=format&fit=crop",
+    img: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1600&auto=format&fit=crop",
   },
   {
     name: "Middle East",
     desc: "A core sourcing region for refined products and LPG, with strong FOB loading availability across major Gulf terminals.",
     products: "Jet A-1, Gasoline, LPG",
-    img: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1600&auto=format&fit=crop",
+    img: "https://images.unsplash.com/photo-1494412651409-8963ce7935a7?q=80&w=1600&auto=format&fit=crop",
   },
   {
     name: "South & Southeast Asia",
     desc: "Fast-growing demand for diesel and LNG as industrial and power generation needs expand across the region.",
     products: "Diesel, LNG, Urea",
-    img: "https://images.unsplash.com/photo-1494412651409-8963ce7935a7?q=80&w=1600&auto=format&fit=crop",
+    img: "https://images.unsplash.com/photo-1520333789090-1afc82db536a?q=80&w=1600&auto=format&fit=crop",
   },
   {
     name: "Europe",
     desc: "CIF NWE-benchmarked diesel and refined product supply for buyers requiring delivered-terms arrangements.",
     products: "EN590 Diesel, Gasoline",
-    img: "https://images.unsplash.com/photo-1520333789090-1afc82db536a?q=80&w=1600&auto=format&fit=crop",
+    img: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1600&auto=format&fit=crop",
   },
 ];
 
