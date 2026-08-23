@@ -6,13 +6,40 @@ import { Mail, MapPin, Phone, Send } from "lucide-react";
 
 export default function ContactDetail() {
   const [submitted, setSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState("");
 
-  function handleSubmit(e: React.FormEvent) {
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    // NOTE: no backend wired up yet — this just shows a confirmation state.
-    // Hook this up to an email service (e.g. Resend, Formspree) or an API route
-    // before shipping to production.
-    setSubmitted(true);
+    setIsSubmitting(true);
+    setError("");
+
+    const form = e.currentTarget;
+    const formData = new FormData(form);
+    const payload = Object.fromEntries(formData.entries());
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(payload),
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data?.error || "Unable to send message.");
+      }
+
+      form.reset();
+      setSubmitted(true);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Unable to send message.");
+    } finally {
+      setIsSubmitting(false);
+    }
   }
 
   return (
@@ -69,8 +96,7 @@ export default function ContactDetail() {
             <div className="border border-forest/15 bg-cream-2 p-10">
               <h3 className="font-display text-2xl text-forest-deep mb-3">Inquiry received.</h3>
               <p className="text-mist">
-                Thanks — this is a placeholder confirmation since the form isn&apos;t wired to a backend yet.
-                Once email delivery is set up, this will actually reach the desk.
+                Your message has been sent to the sales team and they will get back to you shortly.
               </p>
             </div>
           ) : (
@@ -96,11 +122,15 @@ export default function ContactDetail() {
                   className="w-full bg-white border border-forest/15 px-4 py-3 text-charcoal placeholder:text-mist/60 focus:outline-none focus:border-gold-dim transition-colors"
                 />
               </div>
+              {error ? (
+                <p className="text-red-600 font-mono text-xs uppercase tracking-widest">{error}</p>
+              ) : null}
               <button
                 type="submit"
-                className="inline-flex items-center gap-2 bg-gold text-forest-deep font-mono text-xs font-semibold uppercase tracking-widest px-6 py-4 hover:bg-gold-light transition-colors"
+                disabled={isSubmitting}
+                className="inline-flex items-center gap-2 bg-gold text-forest-deep font-mono text-xs font-semibold uppercase tracking-widest px-6 py-4 hover:bg-gold-light transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
               >
-                Send Inquiry
+                {isSubmitting ? "Sending..." : "Send Inquiry"}
                 <Send size={14} />
               </button>
             </form>
