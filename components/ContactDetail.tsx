@@ -6,40 +6,10 @@ import { Mail, MapPin, Phone, Send } from "lucide-react";
 
 export default function ContactDetail() {
   const [submitted, setSubmitted] = useState(false);
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [error, setError] = useState("");
 
-  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setIsSubmitting(true);
-    setError("");
-
-    const form = e.currentTarget;
-    const formData = new FormData(form);
-    const payload = Object.fromEntries(formData.entries());
-
-    try {
-      const response = await fetch("/api/contact", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(payload),
-      });
-
-      const data = await response.json();
-
-      if (!response.ok) {
-        throw new Error(data?.error || "Unable to send message.");
-      }
-
-      form.reset();
-      setSubmitted(true);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : "Unable to send message.");
-    } finally {
-      setIsSubmitting(false);
-    }
+    setSubmitted(true);
   }
 
   return (
@@ -122,15 +92,11 @@ export default function ContactDetail() {
                   className="w-full bg-white border border-forest/15 px-4 py-3 text-charcoal placeholder:text-mist/60 focus:outline-none focus:border-gold-dim transition-colors"
                 />
               </div>
-              {error ? (
-                <p className="text-red-600 font-mono text-xs uppercase tracking-widest">{error}</p>
-              ) : null}
               <button
                 type="submit"
-                disabled={isSubmitting}
-                className="inline-flex items-center gap-2 bg-gold text-forest-deep font-mono text-xs font-semibold uppercase tracking-widest px-6 py-4 hover:bg-gold-light transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+                className="inline-flex items-center gap-2 bg-gold text-forest-deep font-mono text-xs font-semibold uppercase tracking-widest px-6 py-4 hover:bg-gold-light transition-colors"
               >
-                {isSubmitting ? "Sending..." : "Send Inquiry"}
+                Send Inquiry
                 <Send size={14} />
               </button>
             </form>
